@@ -46,7 +46,7 @@
     "@caporal/core": "^2.0.7",
     "@mdn/yari": "4.12.3",
     "@octokit/rest": "^22.0.0",
-    "ajv": "^8.17.1",
+    "ajv": "^8.18.0",
     "ajv-formats": "^3.0.1",
     "async": "^3.2.6",
     "caporal": "^1.4.0",
@@ -55,7 +55,7 @@
     "env-cmd": "10.1.0",
     "fdir": "^6.4.6",
     "gray-matter": "^4.0.3",
-    "yaml": "^2.8.0"
+    "yaml": "^2.8.3"
   },
   "devDependencies": {
     "cspell": "9.1.1",
@@ -67,7 +67,7 @@
     "node-html-parser": "^7.0.1",
     "parse-diff": "^0.11.1",
     "prettier": "3.6.0",
-    "yaml": "^2.8.0",
+    "yaml": "^2.8.3",
     "yargs": "^18.0.0"
   },
   "packageManager": "yarn@1.22.22"
